@@ -1,7 +1,6 @@
-function StudentsList() {
-  const [students, setStudents] = useState([]);
-
-  useEffect(() => {
+pm10-homework
+Список студентов 
+  {
     // Задача 2: Имитация endpoint GET /api/students?group=PM10
     const mockData = [
       { id: 1, firstName: 'Иван', lastName: 'Иванов', email: 'ivanov@pm10.ru' },
